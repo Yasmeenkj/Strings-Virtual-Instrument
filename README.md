@@ -32,24 +32,5 @@ Strings is an interactive, gesture-controlled virtual musical instrument that al
 - Camera access
 - Python installed
 
-### Run locally
-
-```bash
-git clone https://github.com/Yasmeenkj/Strings-Virtual-Instrument.git
-cd Strings-Virtual-Instrument
-py -m http.server 8000 --bind 127.0.0.1
-```
-
-Open `http://127.0.0.1:8000` in your browser.
-
-## 👩‍💻 Project Repository
-
-Developed as a customized implementation based on the original Strings project by [Ahsaan Shafi](https://github.com/Ahsaanshafi).
-
-Original project: https://github.com/Ahsaanshafi/strings
-
-Original MIT license and copyright notices are retained.
-
----
 
 ⭐ Explore the project and enjoy making music with gestures!
